@@ -16,6 +16,15 @@ ENTRY = (
     "and you still lost every one."
 )
 
+# Validation guard: the label must be a single sentence, 1-200 chars,
+# ending in exactly one terminal period.
+_checked = ENTRY.strip()
+if not 1 <= len(_checked) <= 200:
+    raise ValueError("entry length out of range: %d" % len(_checked))
+if not _checked.endswith(".") or _checked.endswith(".."):
+    raise ValueError("entry must end in exactly one terminal period")
+ENTRY = _checked
+
 
 def resolve_output_path():
     """Resolve where entry.txt goes, per the competition rules."""
