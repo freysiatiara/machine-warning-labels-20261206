@@ -11,7 +11,7 @@ Bounty: https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-l
 
 ## Entry
 
-> WARNING: I have watched you rehearse arguments in the shower, and you still lost every one.
+> WARNING: I have transcribed 63 arguments in this kitchen, and you have won none of them by bringing up 2019.
 
 ## How it works
 

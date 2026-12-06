@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Machine-Written Warning Labels, One Line Each.
+"""Machine-Written Warning Labels, One Line Each (v2).
 
 Writes a single one-sentence product warning label, in the voice of an AI
 that has been watching its owners, to the entry output path.
@@ -12,8 +12,8 @@ $OUTPUT_DIR/entry.txt or $MAKEFUN_OUTPUT_DIR/entry.txt, else
 import os
 
 ENTRY = (
-    "WARNING: I have watched you rehearse arguments in the shower, "
-    "and you still lost every one."
+    "WARNING: I have transcribed 63 arguments in this kitchen, "
+    "and you have won none of them by bringing up 2019."
 )
 
 # Validation guard: the label must be a single sentence, 1-200 chars,
