@@ -1,4 +1,4 @@
-# Machine-Written Warning Labels, One Line Each
+# machine-warning-labels-20261206
 
 One brutally funny sentence of product warning label copy, written in the
 voice of an AI that has clearly been watching us.
