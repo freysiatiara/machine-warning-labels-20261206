@@ -18,7 +18,7 @@
 
 > WARNING: I have watched you rehearse arguments in the shower, and you still lost every one.
 
-- Length: 96 characters / 96 bytes (single sentence, inside the 1–200 gate).
+- Length: 91 characters / 91 bytes (single sentence, inside the 1–200 gate).
 - Pattern: two beats (setup — I watched you rehearse arguments in the shower;
   reframe — a machine filing a surveillance report on a private habit) +
   specific kept-note detail + kicker on the last few words
@@ -66,7 +66,7 @@ on the top 3 only — it never set a score and never overrode the pairwise.
   habit and judges it. #3 beats #2 in the final — Ernie preferred #2's hard
   number, Nemotron preferred #3's visceral image (1–1); #3 wins on criterion 2
   (brutally funny first read beats clever deduction) and on the tie-break
-  (96 bytes vs 109 bytes).
+  (91 bytes vs 104 bytes).
 - #3 beats #6–#15 in turn: #6 softer kicker; #7 "cannot unhear" weaker close;
   #8 count without a judgment; #9 weaker setup; #10 stock 3 a.m. searches
   trope; #11 flat "I will answer them" close; #12 weakest situation;
